@@ -1,1 +1,1 @@
-# Alzhaimer_Level_Classification
+# Alzheimer_Level_Classification
